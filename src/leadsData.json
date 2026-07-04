@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh R",
+    "title": "CEO",
+    "company": "ABC",
+    "phone": "(234) 561-4561",
+    "email": "salesappinc@gmail.com",
+    "leadStatus": "New",
+    "ownerAlias": "rr"
+  },
+  {
+    "id": 2,
+    "name": "Ram R",
+    "title": "Test",
+    "company": "Abc",
+    "phone": "123",
+    "email": "",
+    "leadStatus": "New",
+    "ownerAlias": "rr"
+  },
+  {
+    "id": 3,
+    "name": "Diana Prince",
+    "title": "Director",
+    "company": "Wayne Enterprises",
+    "phone": "(555) 019-2831",
+    "email": "diana@wayne.com",
+    "leadStatus": "Working - Contacted",
+    "ownerAlias": "dp"
+  },
+  {
+    "id": 4,
+    "name": "Bruce Wayne",
+    "title": "Chairman",
+    "company": "Wayne Enterprises",
+    "phone": "(555) 019-0000",
+    "email": "bruce@wayne.com",
+    "leadStatus": "Closed - Converted",
+    "ownerAlias": "bw"
+  },
+  {
+    "id": 5,
+    "name": "Clark Kent",
+    "title": "Journalist",
+    "company": "Daily Planet",
+    "phone": "(555) 014-9988",
+    "email": "clark@dailyplanet.com",
+    "leadStatus": "New",
+    "ownerAlias": "ck"
+  },
+  {
+    "id": 6,
+    "name": "Tony Stark",
+    "title": "Chief Architect",
+    "company": "Stark Industries",
+    "phone": "(800) 555-0199",
+    "email": "tony@stark.com",
+    "leadStatus": "Working - Contacted",
+    "ownerAlias": "ts"
+  },
+  {
+    "id": 7,
+    "name": "Peter Parker",
+    "title": "Photographer",
+    "company": "Daily Bugle",
+    "phone": "(718) 555-0122",
+    "email": "peter@bugle.com",
+    "leadStatus": "Closed - Not Converted",
+    "ownerAlias": "pp"
+  },
+  {
+    "id": 8,
+    "name": "Steve Rogers",
+    "title": "Security Lead",
+    "company": "Shield",
+    "phone": "(311) 555-0150",
+    "email": "cap@shield.gov",
+    "leadStatus": "New",
+    "ownerAlias": "sr"
+  },
+  {
+    "id": 9,
+    "name": "Natasha Romanoff",
+    "title": "VP Operations",
+    "company": "Shield",
+    "phone": "(311) 555-0151",
+    "email": "widow@shield.gov",
+    "leadStatus": "Working - Contacted",
+    "ownerAlias": "nr"
+  },
+  {
+    "id": 10,
+    "name": "Wanda Maximoff",
+    "title": "Consultant",
+    "company": "Avengers",
+    "phone": "(415) 555-0177",
+    "email": "wanda@avengers.org",
+    "leadStatus": "New",
+    "ownerAlias": "wm"
+  }
+]
